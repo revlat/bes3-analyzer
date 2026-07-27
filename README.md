@@ -11,6 +11,11 @@ zur Dekodier-Bibliothek (für Dateien und einzelne Live-Nachrichten) siehe
 [`bes3-decoder/`](bes3-decoder/README.md), zum Visualisieren aufgezeichneter
 Logs siehe [`bes3-log-plotter/`](bes3-log-plotter/README.md).
 
+Für eine spätere native Android-App gibt es parallel dazu einen
+Kotlin-Port derselben Dekodier-Logik: [`bes3-decoder-kotlin/`](bes3-decoder-kotlin/README.md)
+(kein Ersatz für die Python-Version, sondern eine unabhängig gepflegte,
+gleichwertige Implementierung für CAN-FD und BLE).
+
 Neben CAN-FD kann [`bes3-decoder/`](bes3-decoder/README.md#ble-unterstützung)
 mittlerweile auch **BLE-Nachrichten** desselben Smart-Systems dekodieren: die
 BLE-2-Byte-ID entspricht den unteren 16 Bit der CAN-Entry-ID, beide nutzen
